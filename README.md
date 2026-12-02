@@ -23,8 +23,7 @@ An interactive birthday surprise website
 ## 🎥 Project Demo
 
 Watch my website demonstration video:
-
-
+https://github.com/maramakshaya-code/birthday-surprise-website/blob/main/surprise%20video.mp4
 
 ## 📚 What I Learned
 - Writing effective prompts
